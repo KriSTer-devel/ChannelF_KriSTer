@@ -1,0 +1,10 @@
+{
+  "core_id": "channelf",
+  "name": "Fairchild Channel F",
+  "category": "Console",
+  "repo": "KriSTer-devel/ChannelF_KriSTer",
+  "upstream_repo": "https://github.com/MiSTer-devel/ChannelF_MiSTer",
+  "upstream_commit": "173e094ccc18",
+  "status": "XSIM PASS (HS=564 VS=2 DE=507 RGB=52513) + VIVADO QUEUED (pending morning KV260 HDMI test)",
+  "notes": "Fixed 3.58MHz MMCM+div8 PLL (+0.033%), fixed emu trailing comma & ADC_BUS inout."
+}
